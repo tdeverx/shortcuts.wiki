@@ -2,8 +2,6 @@ UpdateHub was designed to keep all of your Shortcuts up to date without the requ
 
 **Graphics by** [MediaKit](https://routinehub.co/shortcut/1911)
 
-___
-
 # Features
 ## Bulk Search
 Bulk Search is UpdateHub’s bread and butter, allowing you to check all of your Shortcuts for updates at once. This is achieved by parsing every Shortcut in your library and fetching the data stored in a **”Comment Action”** at the top. This is the only thing you’ll need to add in order for UpdateHub to fetch the latest updates from RoutineHub or a privately hosted json file.
@@ -19,8 +17,6 @@ Manual Search is an optional method to manually check RoutineHub or a privately 
 Sometimes things break and us creators sometimes scramble trying to fix a broken update and publish a new version ASAP. To combat this issue, UpdateHub has support for rolling back an update. If there’s something wrong with a version currently accessible via RoutineHub and you delete it or you update your privately hosted json file, anybody who has already downloaded it will be notified to downgrade the next time they check for an update.
 
 ![Screenshots 3](https://i.imgur.com/uNLswyc.jpg)
-
-___
 
 # Documentation
 ## Overview
